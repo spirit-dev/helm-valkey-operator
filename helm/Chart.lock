@@ -1,6 +1,6 @@
 dependencies:
 - name: valkey-operator
   repository: oci://ghcr.io/hyperspike
-  version: v0.2.1-chart
-digest: sha256:0ae0302ee94e5cf77da68a2bd69c4d41143f39349283d3d138d36967b5cef0e4
-generated: "2026-12-09T10:09:04.747095667Z"
+  version: v0.3.0-chart
+digest: sha256:8dc95be779facd3fb66ee85d2ff8c3c0208461db088f357b52b4aa31f6e28acb
+generated: "2026-12-10T10:08:55.967444148Z"
